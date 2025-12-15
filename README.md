@@ -1,4 +1,7 @@
-## Hi there 👋
+# Hello im Praef! Im currently learning bash but later will try to learn python and rust
+
+## About me:
+### I use Void Linux so i make post installation scripts currently, yall can help me by sending bug reports
 
 <!--
 **praefrbx/praefrbx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
